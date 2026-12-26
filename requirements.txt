@@ -1,0 +1,4 @@
+transformers==4.57.3
+peft==0.17.1
+scikit-learn>=1.6,<2
+numpy>=2,<3
